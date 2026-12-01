@@ -28,7 +28,8 @@ function injectCsp(): Plugin {
 }
 
 export default defineConfig({
-  base: './',
+  base: '/picture-cloaker/',
+  build: {outDir: 'docs'},
   plugins: [react(), injectCsp()],
   test: {
     environment: 'node',
