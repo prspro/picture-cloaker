@@ -3,6 +3,9 @@
 A single-page web app that shows **all metadata** in a photo — EXIF (camera, date, GPS location,
 maker notes), XMP, IPTC, colour profile — and downloads a **metadata-free copy** with one click.
 
+## Site
+[prspro.github.io/picture-cloaker](https://prspro.github.io/picture-cloaker/)
+
 ## Privacy
 
 - Your photo **never leaves your device**. Everything runs in your browser; there is no server,
