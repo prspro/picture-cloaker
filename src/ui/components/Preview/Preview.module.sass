@@ -1,0 +1,22 @@
+@use '../../styles/mixins' as *
+
+.preview
+	margin: 0
+	background: var(--surface)
+	border: 1px solid var(--border)
+	border-radius: var(--radius)
+	padding: 12px
+
+.image
+	display: block
+	width: 100%
+	max-height: 60vh
+	object-fit: contain
+	border-radius: 6px
+	// Checkerboard behind transparent images
+	background: repeating-conic-gradient(#ccc 0% 25%, #eee 0% 50%) 50% / 16px 16px
+
+.caption
+	+note
+	margin-top: 8px
+	word-break: break-all

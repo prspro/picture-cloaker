@@ -28,8 +28,12 @@ function injectCsp(): Plugin {
 }
 
 export default defineConfig({
+  // GitHub Pages serves the repo's docs/ folder at /picture-cloaker/.
   base: '/picture-cloaker/',
-  build: {outDir: 'docs'},
+  // outDir is emptied on every build; files that must survive it (e.g. .nojekyll) live in
+  // public/, which Vite copies into docs/ as-is.
+  publicDir: 'public',
+  build: { outDir: 'docs' },
   plugins: [react(), injectCsp()],
   test: {
     environment: 'node',

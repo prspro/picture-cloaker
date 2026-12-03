@@ -1,0 +1,20 @@
+@use '../../styles/mixins' as *
+
+.item
+	display: grid
+	grid-template-columns: minmax(140px, 35%) 1fr
+	gap: 12px
+	padding: 6px 0
+	border-top: 1px solid var(--border)
+	@media (max-width: $bp-small)
+		grid-template-columns: 1fr
+		gap: 2px
+
+.label
+	color: var(--muted)
+	word-break: break-word
+
+.value
+	margin: 0
+	white-space: pre-wrap
+	overflow-wrap: anywhere
